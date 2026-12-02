@@ -67,15 +67,18 @@ with these columns: `Campaign Name`, `Offer Name`, the chosen filter field, and
 - Distinct-value lookup is capped at 50,000 values to keep the selection UI
   usable. Manual filter values remain available for high-cardinality fields.
 
-## Project layout
+## Project structure
 
 ```text
-telecom_dump_offer_wise_tg_taker_counter.py  # Application entry point
-telecom_dump_counter/
-  app.py                                      # Tkinter interface
-  processor.py                                # CSV and SQLite processing
-tests/
-  test_processor.py                           # Processor unit tests
+.
+├── .gitignore
+├── README.md
+├── telecom_dump_counter/
+│   ├── __init__.py
+│   └── app.py
+├── tests/
+│   └── test_processor.py
+└── telecom_dump_offer_wise_tg_taker_counter.py
 ```
 
 ## Run tests
