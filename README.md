@@ -4,6 +4,7 @@ A lightweight desktop app for filtering large telecom CSV dumps and summarizing
 unique MSISDN takers by campaign, offer, and a selected field value.
 
 **Developer:** Mohammad Zahir Akbari
+
 **Month:** Nov, Dec - 2026
 
 ## What it does
