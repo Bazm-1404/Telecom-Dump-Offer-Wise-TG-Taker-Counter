@@ -32,13 +32,17 @@ No third-party Python packages are required.
 
 ## Run
 
-From the project directory:
+From the project directory, launch the desktop app with either command:
 
 ```powershell
 python telecom_dump_offer_wise_tg_taker_counter.py
 ```
 
-Or, on macOS/Linux:
+```sh
+python -m telecom_dump_counter
+```
+
+On macOS/Linux, you can also run the script with `python3`:
 
 ```sh
 python3 telecom_dump_offer_wise_tg_taker_counter.py
@@ -71,14 +75,20 @@ with these columns: `Campaign Name`, `Offer Name`, the chosen filter field, and
 
 ```text
 .
+├── .github/
+│   └── workflows/
+│       └── python-tests.yml       # Automated test workflow
 ├── .gitignore
+├── LICENSE                       # MIT License
 ├── README.md
 ├── telecom_dump_counter/
 │   ├── __init__.py
-│   └── app.py
+│   ├── __main__.py                # Enables `python -m telecom_dump_counter`
+│   ├── app.py                     # Tkinter interface
+│   └── processor.py               # CSV and SQLite processing
 ├── tests/
 │   └── test_processor.py
-└── telecom_dump_offer_wise_tg_taker_counter.py
+└── telecom_dump_offer_wise_tg_taker_counter.py  # Script entry point
 ```
 
 ## Run tests
@@ -87,6 +97,20 @@ with these columns: `Campaign Name`, `Offer Name`, the chosen filter field, and
 python -m unittest discover -s tests -v
 ```
 
+The repository also includes a GitHub Actions workflow for running the Python
+tests.
+
+## Releases and roadmap
+
+- **Latest release:** [v1.0.0 — Telecom Dump Counter](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/tag/v1.0.0)
+- **Completed:** [Improve CSV Processing Speed (#1)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/1)
+- **Planned:** [Add Processing Cancellation (#2)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/2)
+- **Planned:** [Improve CSV Processing Performance (#3)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/3)
+
+See the [releases](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases)
+and [issues](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues)
+for current updates and work in progress.
+
 ## Handling telecom data
 
 CSV dumps may contain sensitive personal data. Keep input dumps and generated
@@ -94,5 +118,4 @@ reports out of public repositories; review repository contents before pushing.
 
 ## License
 
-No license is currently specified. Add a license before redistributing this
-project.
+This project is distributed under the [MIT License](LICENSE).
