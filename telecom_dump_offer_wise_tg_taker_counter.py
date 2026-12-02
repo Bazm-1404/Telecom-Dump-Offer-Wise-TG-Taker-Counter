@@ -1,7 +1,7 @@
-"""Launch the Telecom Dump Offer-Wise TG & Taker Counter."""
+import tkinter as tk
+from telecom_dump_counter.app import TGCounter
 
-from telecom_dump_counter.app import main
-
-
-if __name__ == "__main__":
-    main()
+if __name__ == '__main__':
+    root = tk.Tk()
+    TGCounter(root)
+    root.mainloop()
