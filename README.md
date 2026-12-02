@@ -4,6 +4,7 @@ A lightweight desktop app for filtering large telecom CSV dumps and summarizing
 unique MSISDN takers by campaign, offer, and a selected field value.
 
 **Developer:** Mohammad Zahir Akbari
+
 **Month:** Nov, Dec - 2026
 
 ## What it does
@@ -72,9 +73,9 @@ with these columns: `Campaign Name`, `Offer Name`, the chosen filter field, and
 telecom_dump_offer_wise_tg_taker_counter.py  # Application entry point
 telecom_dump_counter/
   app.py                                      # Tkinter interface
-  processor.py                               # CSV and SQLite processing
+  processor.py                                # CSV and SQLite processing
 tests/
-  test_processor.py                          # Processor unit tests
+  test_processor.py                           # Processor unit tests
 ```
 
 ## Run tests
@@ -92,4 +93,3 @@ reports out of public repositories; review repository contents before pushing.
 
 No license is currently specified. Add a license before redistributing this
 project.
-#
