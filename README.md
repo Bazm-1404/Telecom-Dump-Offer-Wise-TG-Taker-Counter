@@ -103,7 +103,7 @@ tests.
 ## Releases and roadmap
 
 - **Latest release:** [v1.0.0 — Telecom Dump Counter](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/releases/tag/v1.0.0)
-- **Completed:** [Improve CSV Processing Speed (#1)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/1)
+- **Duplicate:** [Improve CSV Processing Speed (#1)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/1) — closed as a duplicate; the work is not marked complete.
 - **Planned:** [Add Processing Cancellation (#2)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/2)
 - **Planned:** [Improve CSV Processing Performance (#3)](https://github.com/Bazm-1404/Telecom-Dump-Offer-Wise-TG-Taker-Counter/issues/3)
 
